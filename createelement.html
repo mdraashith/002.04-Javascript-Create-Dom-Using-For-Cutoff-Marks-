@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1 id="result"></h1>
+  <script>
+        let tm=document.createElement("label");
+        tm.innerText=("Tamil");
+        document.body.append(tm);
+        let tam=document.createElement("input");
+        tam.setAttribute("type","number");
+        let ab=document.createElement("br");
+        document.body.append(tam,ab);
+
+
+        let eg=document.createElement("label");
+        eg.innerText=("English");
+        document.body.append(eg);
+        let eng=document.createElement("input");
+        eng.setAttribute("type","number");
+        let bc=document.createElement("br");
+        document.body.append(eng,bc);
+
+
+
+        
+        let mt=document.createElement("label");
+        mt.innerText=("Maths");
+        document.body.append(mt);
+        let math=document.createElement("input");
+        math.setAttribute("type","number");
+        let cd=document.createElement("br");
+        document.body.append(math,cd)
+
+
+        let chm=document.createElement("label");
+        chm.innerText=("Chemistry");
+        document.body.append(chm);
+        let ch=document.createElement("input")
+        ;
+        ch.setAttribute("type","number");
+        let de=document.createElement("br");
+        document.body.append(ch,de)
+
+
+        let phy=document.createElement("label");
+        phy.innerText=("Physics");
+        document.body.append(phy);
+        let ph=document.createElement("input");
+        ph.setAttribute("type","number");
+        let ef=document.createElement("br");
+        document.body.append(ph,ef)
+
+        let btn=document.createElement("button");
+        btn.innerText=("Click Me");
+        document.body.appendChild(btn);
+
+        let op=document.getElementById("result");
+
+        btn.onclick=function()
+        {
+          let maths=Number(math.value);
+          let Physics=Number(ph.value);
+          let chemistry=Number(ch.value);
+
+          let cutoff=maths+(Physics/2)+(chemistry/2);
+          
+          if(cutoff>=190)
+          {
+              op.innerText="eligible for mbbs";
+          }
+          else if(cutoff>=150)
+            {
+              op.innerText="eligible for Engineering";
+            }
+            else
+            {
+              op.innerText="not eleigible";
+            }
+        }
+
+  </script>
+</body>
+</html>
